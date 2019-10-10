@@ -1,5 +1,5 @@
-## Project Name
-Inssa it
+# Project Name
+## Inssa it
 # Team Members
 ### Sookyung Kim / [GitHub](https://github.com/sooish)
 ### Minwoong Kang / [GitHub](https://github.com/happymwkang)
