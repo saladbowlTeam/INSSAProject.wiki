@@ -1,5 +1,5 @@
 ## Project Name
-## Inssa it
+ Inssa it
 # Team Members
 * Sookyung Kim
 * Minwoong Kang
